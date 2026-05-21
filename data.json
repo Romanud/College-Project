@@ -1,0 +1,17 @@
+{
+  "college": "Phoenix college of management",
+  "course": "Bachelor in Information Technology",
+  "project": "AI Chatbot Web Application",
+  "author": "Roman Mani Upadhyay",
+  "description": "This chatbot answers questions using AI and predefined knowledge.",
+  "features": [
+    "Real-time chat",
+    "AI-based responses",
+    "User-friendly interface"
+  ],
+  "faqs": {
+    "what is this project": "This is an AI chatbot web application developed using Flask and Gemini API.",
+    "who developed this": "This project was developed by Roman Mani Upadhyay.",
+    "what technologies are used": "Python, Flask, HTML, CSS, JavaScript, and Google Gemini API."
+  }
+}
